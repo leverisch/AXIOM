@@ -1,0 +1,240 @@
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="5.0" version="22.0.0" etag="xxx" type="device">
+  <diagram name="Login Sequence Diagram" id="login-seq">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Nota: Caso de uso Login -->
+        <mxCell id="note1" value="&lt;b&gt;Caso de uso: Login&lt;/b&gt;&lt;br&gt;Proceso de autenticación de usuario&lt;br&gt;con validación de credenciales" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=15;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="200" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Actor: Usuario -->
+        <mxCell id="actor_usuario" value="&lt;b&gt;Usuario&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="120" y="150" width="30" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Lifeline: Usuario -->
+        <mxCell id="lifeline_usuario" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="130" y="240" width="10" height="560" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="line_usuario" value="" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#6c8ebf;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="135" y="800" as="sourcePoint" />
+            <mxPoint x="135" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Actor: Sistema -->
+        <mxCell id="actor_sistema" value="&lt;b&gt;Sistema&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="420" y="150" width="100" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Lifeline: Sistema -->
+        <mxCell id="lifeline_sistema" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="465" y="270" width="10" height="500" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="line_sistema" value="" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#d6b656;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="800" as="sourcePoint" />
+            <mxPoint x="470" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Actor: Base de Datos -->
+        <mxCell id="actor_bd" value="&lt;b&gt;Base de Datos&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="150" width="100" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Lifeline: Base de Datos -->
+        <mxCell id="lifeline_bd" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="805" y="390" width="10" height="280" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="line_bd" value="" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#82b366;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="810" y="800" as="sourcePoint" />
+            <mxPoint x="810" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Activación Usuario -->
+        <mxCell id="activation_usuario_1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#0066CC;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="130" y="270" width="10" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="activation_usuario_2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#0066CC;strokeColor=#0066CC;" vertex="1" parent="1">
+          <mxGeometry x="130" y="720" width="10" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Activación Sistema -->
+        <mxCell id="activation_sistema_1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#CC9900;strokeColor=#CC9900;" vertex="1" parent="1">
+          <mxGeometry x="465" y="300" width="10" height="60" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="activation_sistema_2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#CC9900;strokeColor=#CC9900;" vertex="1" parent="1">
+          <mxGeometry x="465" y="390" width="10" height="280" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="activation_sistema_3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#CC9900;strokeColor=#CC9900;" vertex="1" parent="1">
+          <mxGeometry x="465" y="690" width="10" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Activación Base de Datos -->
+        <mxCell id="activation_bd_1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#66CC66;strokeColor=#66CC66;" vertex="1" parent="1">
+          <mxGeometry x="805" y="430" width="10" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="activation_bd_2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#66CC66;strokeColor=#66CC66;" vertex="1" parent="1">
+          <mxGeometry x="805" y="540" width="10" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="activation_bd_3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#66CC66;strokeColor=#66CC66;" vertex="1" parent="1">
+          <mxGeometry x="805" y="620" width="10" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Mensaje 1: Ingresa credenciales -->
+        <mxCell id="msg1" value="1: Ingresa usuario y contraseña" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;entryX=0;entryY=0;" edge="1" parent="1" source="activation_usuario_1" target="activation_sistema_1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="150" y="280" as="sourcePoint" />
+            <mxPoint x="230" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 2: Validar formato -->
+        <mxCell id="msg2" value="2: Validar formato de datos" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="320" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="520" y="320" />
+              <mxPoint x="520" y="345" />
+            </Array>
+            <mxPoint x="475" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 3: Iniciar autenticación -->
+        <mxCell id="msg3" value="3: Iniciar proceso de autenticación" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="475" y="400" as="sourcePoint" />
+            <mxPoint x="475" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Nota: Validación en BD -->
+        <mxCell id="note2" value="&lt;b&gt;Validación en BD&lt;/b&gt;&lt;br&gt;Se verifican credenciales&lt;br&gt;contra registros almacenados" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=15;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="900" y="400" width="180" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Mensaje 4: Consultar usuario -->
+        <mxCell id="msg4" value="4: SELECT usuario WHERE username=?" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1" source="activation_sistema_2" target="activation_bd_1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="480" y="430" as="sourcePoint" />
+            <mxPoint x="560" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 5: Retornar datos usuario -->
+        <mxCell id="msg5" value="5: Retornar datos del usuario" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1" source="activation_bd_1" target="activation_sistema_2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="465" as="sourcePoint" />
+            <mxPoint x="480" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Fragmento ALT -->
+        <mxCell id="alt_fragment" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;width=60;height=30;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="800" height="250" as="geometry" />
+        </mxCell>
+        
+        <!-- Condición: Usuario existe y contraseña correcta -->
+        <mxCell id="alt_condition1" value="[Usuario existe y contraseña correcta]" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingTop=4;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="510" width="280" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Línea divisoria ALT -->
+        <mxCell id="alt_divider" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;dashed=1;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="100" y="620" width="800" height="8" as="geometry" />
+        </mxCell>
+        
+        <!-- Mensaje 6: Verificar contraseña -->
+        <mxCell id="msg6" value="6: Verificar hash de contraseña" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="475" y="540" as="sourcePoint" />
+            <mxPoint x="805" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 7: Confirmar match -->
+        <mxCell id="msg7" value="7: Hash coincide (true)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#009900;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805" y="575" as="sourcePoint" />
+            <mxPoint x="475" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 8: Generar token -->
+        <mxCell id="msg8" value="8: Generar token de sesión" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#009900;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="590" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="540" y="590" />
+              <mxPoint x="540" y="610" />
+            </Array>
+            <mxPoint x="475" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Condición: else (Credenciales inválidas) -->
+        <mxCell id="alt_condition2" value="[else: Usuario no existe o contraseña incorrecta]" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;spacingTop=4;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="630" width="340" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Mensaje 9: Registrar intento fallido -->
+        <mxCell id="msg9" value="9: Registrar intento fallido" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#CC0000;" edge="1" parent="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="475" y="665" as="sourcePoint" />
+            <mxPoint x="805" y="665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 10: Confirmar registro -->
+        <mxCell id="msg10" value="10: Registro guardado" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#CC0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805" y="690" as="sourcePoint" />
+            <mxPoint x="475" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 11: Generar mensaje error -->
+        <mxCell id="msg11" value="11: Preparar mensaje de error" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;strokeColor=#CC0000;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="705" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="540" y="705" />
+              <mxPoint x="540" y="725" />
+            </Array>
+            <mxPoint x="475" y="725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mensaje 12: Respuesta al usuario (éxito) -->
+        <mxCell id="msg12" value="12: Mostrar resultado (éxito o error)" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="465" y="755" as="sourcePoint" />
+            <mxPoint x="140" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Nota final -->
+        <mxCell id="note3" value="&lt;b&gt;Fin del proceso&lt;/b&gt;&lt;br&gt;El usuario recibe feedback&lt;br&gt;inmediato sobre el resultado" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=15;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="40" y="780" width="180" height="80" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

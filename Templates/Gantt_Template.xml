@@ -1,0 +1,28 @@
+
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    
+    <!-- Timeline -->
+    <mxCell id="timeline" value="Roadmap Proyecto" style="swimlane;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;horizontal=1;horizontalStack=0;fillColor=#F5F5F5;strokeColor=#CCCCCC;" vertex="1" parent="1">
+      <mxGeometry x="40" y="40" width="600" height="200" as="geometry"/>
+    </mxCell>
+    
+    <!-- Fila 1 -->
+    <mxCell id="row1" value="1. Análisis" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=5;fontColor=#333333;" vertex="1" parent="timeline">
+      <mxGeometry y="30" width="600" height="40" as="geometry"/>
+    </mxCell>
+    <mxCell id="bar1" value="Responsable: Arquitecto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;fontSize=10;" vertex="1" parent="row1">
+      <mxGeometry x="170" y="10" width="120" height="20" as="geometry"/>
+    </mxCell>
+    
+    <!-- Fila 2 -->
+    <mxCell id="row2" value="2. Desarrollo" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=5;fontColor=#333333;" vertex="1" parent="timeline">
+      <mxGeometry y="70" width="600" height="40" as="geometry"/>
+    </mxCell>
+    <mxCell id="bar2" value="Responsable: Dev Team" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;align=center;fontSize=10;" vertex="1" parent="row2">
+      <mxGeometry x="170" y="10" width="180" height="20" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>

@@ -1,0 +1,102 @@
+
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <!-- Viewport -->
+    <mxCell id="view_main" value="Perfil de Usuario Completo" style="swimlane;html=1;childLayout=none;horizontal=1;startSize=40;fillColor=#EBEBEB;strokeColor=none;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+      <mxGeometry x="0" y="0" width="800" height="900" as="geometry"/>
+    </mxCell>
+    <!-- Card -->
+    <mxCell id="card_form" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DDDDDD;shadow=1;" vertex="1" parent="view_main">
+      <mxGeometry x="100" y="60" width="600" height="800" as="geometry"/>
+    </mxCell>
+
+    <!-- Fila 1: Nombre, Apellido, DNI -->
+    <mxCell id="lbl_nombre" value="Nombre" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="40" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_nombre" value="Juan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="65" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_apellido" value="Apellido" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="40" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_apellido" value="Pérez" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="65" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_dni" value="DNI / ID" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="40" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_dni" value="12345678" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="65" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <!-- Fila 2: Fecha Nacimiento, Teléfono, Celular -->
+    <mxCell id="lbl_fecha" value="Fecha Nacimiento" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="120" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_fecha" value="DD/MM/AAAA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="145" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_telefono" value="Teléfono Fijo" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="120" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_telefono" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="145" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_celular" value="Celular" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="120" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_celular" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="145" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <!-- Fila 3: Dirección, Ciudad -->
+    <mxCell id="lbl_direccion" value="Dirección Completa" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="200" width="310" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_direccion" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="225" width="310" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_ciudad" value="Ciudad" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="200" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_ciudad" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="400" y="225" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <!-- Fila 4: País, Código Postal -->
+    <mxCell id="lbl_pais" value="País" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="280" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_pais" value="Seleccionar..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="305" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <mxCell id="lbl_postal" value="Código Postal" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="280" width="150" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_postal" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="220" y="305" width="150" height="40" as="geometry"/>
+    </mxCell>
+
+    <!-- Fila 5: Biografía -->
+    <mxCell id="lbl_bio" value="Biografía / Notas" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="360" width="520" height="20" as="geometry"/>
+    </mxCell>
+    <mxCell id="inp_bio" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;align=left;spacingLeft=10;fontColor=#333333;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="385" width="520" height="100" as="geometry"/>
+    </mxCell>
+
+    <!-- Botón -->
+    <mxCell id="btn_guardar" value="GUARDAR CAMBIOS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#28A745;fontColor=#FFFFFF;fontStyle=1;strokeColor=none;" vertex="1" parent="card_form">
+      <mxGeometry x="40" y="520" width="520" height="50" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>

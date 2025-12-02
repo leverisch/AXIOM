@@ -1,0 +1,26 @@
+
+<mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <!-- Servidor -->
+    <mxCell id="server" value="Servidor" style="shape=mxgraph.network.server;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+      <mxGeometry x="60" y="60" width="80" height="80" as="geometry"/>
+    </mxCell>
+    <!-- Firewall -->
+    <mxCell id="firewall" value="Firewall" style="shape=mxgraph.network.firewall;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+      <mxGeometry x="200" y="60" width="80" height="80" as="geometry"/>
+    </mxCell>
+    <!-- Router -->
+    <mxCell id="router" value="Router" style="shape=mxgraph.network.router;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+      <mxGeometry x="340" y="60" width="80" height="80" as="geometry"/>
+    </mxCell>
+    <!-- Conexiones -->
+    <mxCell id="edge1" edge="1" parent="1" source="server" target="firewall" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666666;">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="edge2" edge="1" parent="1" source="firewall" target="router" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#666666;">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>
